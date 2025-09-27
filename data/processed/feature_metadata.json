@@ -1,0 +1,43 @@
+{
+  "feature_names": [
+    "weekly_car_km",
+    "weekly_public_transport_hours",
+    "beef_meals_per_week",
+    "chicken_meals_per_week",
+    "vegetarian_meals_per_week",
+    "monthly_electricity_kwh",
+    "monthly_gas_kwh",
+    "weekly_shopping_spend",
+    "flights_per_year",
+    "total_meals_per_week",
+    "meat_ratio",
+    "high_impact_meat_ratio",
+    "total_monthly_energy_kwh",
+    "electricity_ratio",
+    "transport_intensity",
+    "high_car_usage",
+    "frequent_flyer",
+    "high_beef_consumption",
+    "transport_bike",
+    "transport_car",
+    "transport_public_transport",
+    "transport_walk",
+    "shopping_low",
+    "shopping_moderate",
+    "shopping_high",
+    "shopping_very_high",
+    "flights_none",
+    "flights_occasional",
+    "flights_frequent",
+    "flights_very_frequent"
+  ],
+  "n_features": 30,
+  "n_samples_train": 8000,
+  "n_samples_test": 2000,
+  "target_stats": {
+    "mean": 132.10519857396545,
+    "std": 40.023752506352686,
+    "min": 34.46467985294864,
+    "max": 358.74564499584835
+  }
+}

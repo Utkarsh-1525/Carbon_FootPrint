@@ -1,0 +1,16 @@
+Carbon Footprint Prediction Model Summary
+=============================================
+
+Model Type: XGBoost Regression
+Test MAE: 3.50 kg CO2/week
+Test R²: 0.987
+Test MAPE: 2.8%
+Performance Level: Excellent
+Predictions within ±10kg: 96.5%
+
+Top 5 Features:
+  1. lifestyle_impact (49.1%)
+  2. weekly_shopping_spend (12.4%)
+  3. weekly_total_energy_kwh (8.6%)
+  4. weekly_car_km (7.8%)
+  5. total_monthly_energy_kwh (6.6%)
